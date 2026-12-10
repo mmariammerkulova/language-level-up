@@ -1,0 +1,17 @@
+{
+  "name": "language-level-up",
+  "displayName": "Language Level Up",
+  "version": "1.0.0",
+  "description": "Language practice tailored to you, in any language. Builds a personal practice page set just a little above your level: a curious chat buddy that corrects you gently, spaced-repetition flashcards, verb drills, graded reading stories from the language's culture, and a tally of your mistakes by theme.",
+  "author": {
+    "name": "Maria Merkulova"
+  },
+  "license": "MIT",
+  "keywords": [
+    "language learning",
+    "flashcards",
+    "conversation practice",
+    "verb drills",
+    "graded reading"
+  ]
+}
