@@ -29,6 +29,10 @@ The page works best in the Claude apps (claude.ai on the web, desktop and mobile
 
 The plugin runs no scripts on your computer, calls no other servers and collects no analytics.
 
+## Privacy
+
+The plugin's publisher receives none of your information. Read the full [privacy policy](PRIVACY.md) for what the page stores and where.
+
 ## License
 
 MIT. See `LICENSE`.
