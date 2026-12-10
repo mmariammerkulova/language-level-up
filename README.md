@@ -31,7 +31,7 @@ The plugin runs no scripts on your computer, calls no other servers and collects
 
 ## Privacy
 
-The plugin's publisher receives none of your information. Read the full [privacy policy](PRIVACY.md) for what the page stores and where.
+The plugin's publisher receives none of your information. Read the full [privacy policy] (https://github.com/mmariammerkulova/language-level-up/blob/main/PRIVACY.md) for what the page stores and where.
 
 ## License
 
