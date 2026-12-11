@@ -6,7 +6,7 @@ Language Level Up is a plugin for Claude, published by Maria Merkulova. It conta
 
 ## Who handles your information
 
-I, the publisher, do not run any server or service for this plugin, and I never receive, see or store any of your information. Everything the plugin does happens inside Claude, and the page it builds is hosted by Anthropic as one of your own artifacts in your Claude account. Anthropic's handling of that information is described in [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy).
+I, the publisher, do not run any server or service for this plugin, and I never receive, see or store any of your information. Everything the plugin does happens inside Claude, and the page it builds is hosted by Anthropic as one of your own artifacts in your Claude account. Anthropic's handling of that information is described in Anthropic's own privacy policy, published on Anthropic's website.
 
 ## What the page stores
 
@@ -24,7 +24,7 @@ The page's database is set up so that only you, as the page's owner, can read or
 
 - **Claude.** Your chat messages, the requests for recaps, reading stories, new flashcards and "Why?" explanations are processed by Claude through the hosted page's built-in Claude access, under Anthropic's terms.
 - **Voice, only if you use it.** The Listen buttons read text aloud with Claude's voice, and the Speak button turns your speech into text, through the hosted page's built-in voice features.
-- **Fonts.** Your browser loads the page's fonts from Google Fonts. Like any web request, this lets Google see technical details such as your IP address, but none of your practice information is included. [Google's privacy policy](https://policies.google.com/privacy) applies to that request.
+- **Fonts.** Your browser loads the page's fonts from Google Fonts. Like any web request, this lets Google see technical details such as your IP address, but none of your practice information is included. Google's own privacy policy applies to that request.
 
 The plugin and the page use no analytics, no advertising and no tracking, and they send nothing to me or to anyone else.
 
@@ -42,4 +42,4 @@ If this policy changes, the new version will be published in this file with a ne
 
 ## Contact
 
-If you have a question about this policy, please open an issue at [github.com/mmariammerkulova/language-level-up/issues](https://github.com/mmariammerkulova/language-level-up/issues).
+If you have a question about this policy, please open an issue on the Issues tab of this plugin's GitHub repository.
