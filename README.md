@@ -27,6 +27,7 @@ The page works best in the Claude apps (claude.ai on the web, desktop and mobile
 - **Claude.** The chat, the recaps, the reading stories, "Add words" and the "Why?" explanations ask Claude through the hosted page's built-in Claude access. Nothing is sent to any other AI service.
 - **Your progress.** Your name, your current lesson, flashcard progress, drill statistics, chat recaps and stories are saved in the page's own database, readable and writable only by the page's owner, and also in your browser as a fallback.
 - **Voice.** If you allow it, the Listen buttons read text aloud with Claude's voice and the Speak button turns your speech into text, through the hosted page's built-in voice features.
+- **Your look.** If you asked for a look of your own, Claude writes a short description of it into the page, and your browser remembers whether you last chose your look or the classic one. That choice stays on your device.
 - **Fonts.** The page loads its fonts from Google Fonts.
 
 The plugin runs no scripts on your computer, calls no other servers and collects no analytics.

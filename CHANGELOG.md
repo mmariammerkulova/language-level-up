@@ -7,6 +7,9 @@
 - A footer button on the page switches between the learner's look and the classic Night arcade design at any time, and the page remembers the choice, so a look the learner doesn't like is never a dead end. They can also ask Claude in plain words to change any part of the look.
 - For a learner who already has a page, a new look is built as a preview first and replaces their page only after they approve it.
 
+### Documentation
+- README and privacy policy now explain what a look of your own stores: a short description of the look in the page's code, and the classic-or-own choice kept only in your browser.
+
 ### Fixes
 - Right-to-left languages (Arabic, Hebrew, Persian, Urdu and others): every target-language element now gets `dir="auto"`, so chat bubbles, stories, questions and typing run right to left, and lines mixing English and the target language no longer scramble.
 - Chat feedback matching now ignores Spanish and Arabic punctuation (¿ ¡ ، ؟ ؛ « » and quotes), not only Japanese marks.
