@@ -12,7 +12,7 @@ This is the page template for the language-practice-page skill. Read this file w
 <style>/* NIGHT ARCADE — glowing kawaii objects floating in a dark room: hanging stars, sparkles, sticker windows, chromatic glow. */
 :root{color-scheme:dark;
  --bg:#140C20;--panel:rgba(38,24,56,.78);--solid:#27183C;--soft:rgba(255,236,248,.06);--field:rgba(255,236,248,.07);
- --ink:#FFF1F7;--title:#FFF5EC;--line:rgba(255,200,230,.20);--muted:#C9B5D6;
+ --ink:#FFF1F7;--title:#FFF5EC;--line:rgba(255,200,230,.20);--edge:rgba(255,200,230,.5);--muted:#C9B5D6;
  --btn:linear-gradient(135deg,#FF8AB6,#FFA472);--acc-ink:#2A0E22;--btn-sh:0 4px 0 #B8436E,0 0 24px rgba(255,138,182,.45);
  --btn2:linear-gradient(135deg,#86E6F0,#BBA3FF);--acc2-ink:#1B1030;--btn2-sh:0 4px 0 #5A64B8,0 0 22px rgba(134,230,240,.35);
  --hi:#FF8AB6;--hi-ink:#2A0E22;--you:linear-gradient(135deg,#3C58D6,#8558D9);--you-ink:#FFFFFF;--mark:rgba(255,211,110,.26);
@@ -104,18 +104,18 @@ body.kc:not(.furi) rt{display:none}
 .fb.ok{border-style:solid;border-color:var(--ok)}
 .note{font-size:13px;color:var(--muted)}.typing{color:var(--muted);font-size:15px;animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{opacity:.45}}
 form.say{display:flex;gap:12px;padding:16px;border-top:2px solid var(--line);align-items:stretch}
-textarea,input[type=text]{border:2px solid var(--line);border-radius:18px;padding:12px 16px;background:var(--field);font-size:17px;color:var(--ink)}
+textarea,input[type=text]{border:2px solid var(--edge);border-radius:18px;padding:12px 16px;background:var(--field);font-size:17px;color:var(--ink)}
 textarea::placeholder,input::placeholder{color:var(--muted)}
 textarea:focus,input[type=text]:focus{outline:none;border-color:var(--focus)}
 textarea{flex:1;resize:none;min-height:52px;max-height:160px}
 .btn{border:0;border-radius:999px;background:var(--btn);color:var(--acc-ink);padding:12px 22px;font:600 15px/1.2 var(--latin);min-height:48px;white-space:nowrap;box-shadow:var(--btn-sh);display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .15s,filter .15s}
 .btn:hover{filter:brightness(1.07);transform:translateY(-1px)}.btn:active{transform:translateY(3px);box-shadow:none}
 .btn.acc{background:var(--btn2);color:var(--acc2-ink);box-shadow:var(--btn2-sh)}
-.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--line)}.btn.ghost:hover{background:var(--hover)}
+.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--edge)}.btn.ghost:hover{background:var(--hover)}
 .btn:disabled{opacity:.45;cursor:default;transform:none}
 .mic.on{background:var(--btn2);color:var(--acc2-ink)}
 .bar{display:flex;gap:20px;flex-wrap:wrap;padding:14px 22px 0;align-items:center}.bar:not(:has(> :not([hidden]))){display:none}
-select{border:2px solid var(--line);border-radius:12px;background:var(--field);color:var(--ink);padding:4px 10px;min-height:36px;font-size:13px}
+select{border:2px solid var(--edge);border-radius:12px;background:var(--field);color:var(--ink);padding:4px 10px;min-height:36px;font-size:13px}
 aside{position:sticky;top:14px;padding:22px;display:flex;flex-direction:column;gap:12px;max-height:calc(100vh - 28px);overflow-y:auto}
 aside>div:empty{display:none}
 h2{font:600 24px/1.1 var(--display);margin:0 0 4px;color:var(--title)}
@@ -158,7 +158,9 @@ ul.mine{list-style:none;padding:0;margin:0;display:flex;flex-direction:column}ul
 .mrow{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) minmax(0,8em);gap:12px;align-items:center;width:100%;border:0;border-bottom:2px dashed var(--line);background:none;padding:12px 8px;text-align:left;font-size:15px;min-height:48px;color:var(--ink);border-radius:12px}
 .mrow:hover{background:var(--hover)}.mrow[aria-pressed=true]{background:var(--soft)}.mrow i{height:12px}.mrow span:last-child{text-align:right;font-variant-numeric:tabular-nums}.mrow small{color:var(--muted)}
 #mList{display:flex;flex-direction:column;gap:10px}#mH{margin-bottom:12px}
-footer{margin-top:36px;text-align:center}
+footer{margin-top:36px;text-align:center}footer .mini{margin-left:14px}
+/* the learner's own look (SKILL.md Step 3b) lives in <style id="look">; the footer button switches it off and on, and [data-look] decoration hides with it */
+html.classic [data-look]{display:none!important}
 .mini{border:0;background:none;border-radius:6px;padding:4px 0;min-height:32px;display:inline-flex;align-items:center;color:var(--ink);font-size:14px;font-weight:500;text-decoration:underline;text-decoration-color:var(--hi);text-decoration-thickness:2px;text-underline-offset:5px}
 .mini:hover{color:var(--hi)}.mini:disabled{opacity:.5;text-decoration:none}
 label.note{display:inline-flex;align-items:center;gap:10px}
@@ -281,7 +283,7 @@ aside.panel,#kcard,#gloss{outline:none}
   <p class="note">Counted from your chat recaps. Tap a theme to see the examples.</p><div id="mBars"><p class="empty">Finish a chat with “End &amp; get recap” and your mistakes will be counted here.</p></div><p class="note" id="mSort"></p></div>
  <div class="panel pad"><h2 id="mH">Examples</h2><div id="mList"><p class="empty">Pick a theme on the left.</p></div></div>
 </div></section>
-<footer class="note"><span id="foot"></span></footer>
+<footer class="note"><span id="foot"></span><button class="mini" id="lookBtn" type="button" hidden></button></footer>
 </div>
 <script>
 {
@@ -292,12 +294,15 @@ const ruby=s=>esc(s).replace(/([々一-鿿]+)\{([ぁ-ゖー]+)\}/g,'<ruby>$1<rt>
 const plain=s=>String(s??'').replace(/\{[^}]*\}/g,'');
 const T=CONFIG.target,B=CONFIG.buddy,BK=CONFIG.book,unitName=BK.unit||'Lesson';
 document.title=CONFIG.appTitle;$('title').textContent=CONFIG.appTitle;$('tagline').textContent=CONFIG.tagline||'';
-const tagLang=()=>document.querySelectorAll('.tl:not([lang])').forEach(e=>e.lang=T.code);tagLang();new MutationObserver(tagLang).observe(document.body,{childList:true,subtree:true});$('inp').placeholder=T.inputHint||'';$('dIn').placeholder=T.drillHint||'';
+const RTL=/^(ar|he|fa|ur|ps|yi|dv|ckb)(-|$)/i.test(T.code||'');
+const tagLang=()=>document.querySelectorAll('.tl:not([data-tl])').forEach(e=>{e.dataset.tl=1;e.lang=T.code;if(RTL)e.dir='auto'});tagLang();new MutationObserver(tagLang).observe(document.body,{childList:true,subtree:true});$('inp').placeholder=T.inputHint||'';$('dIn').placeholder=T.drillHint||'';
 $('kickT').textContent=T.kick||'';$('kickT').hidden=!T.kick;{const FONTS={ja:'Noto Sans JP',ko:'Noto Sans KR',zh:'Noto Sans SC','zh-tw':'Noto Sans TC','zh-hk':'Noto Sans TC','zh-hant':'Noto Sans TC',th:'Noto Sans Thai',lo:'Noto Sans Lao',km:'Noto Sans Khmer',my:'Noto Sans Myanmar',ar:'Noto Sans Arabic',fa:'Noto Sans Arabic',ur:'Noto Sans Arabic',he:'Noto Sans Hebrew',hi:'Noto Sans Devanagari',mr:'Noto Sans Devanagari',ne:'Noto Sans Devanagari',bn:'Noto Sans Bengali',ta:'Noto Sans Tamil',te:'Noto Sans Telugu',gu:'Noto Sans Gujarati',pa:'Noto Sans Gurmukhi',kn:'Noto Sans Kannada',ml:'Noto Sans Malayalam',si:'Noto Sans Sinhala',am:'Noto Sans Ethiopic',ka:'Noto Sans Georgian',hy:'Noto Sans Armenian'};
  const lc=String(T.code||'').toLowerCase(),f=T.font||FONTS[lc]||FONTS[lc.split('-')[0]]||'Noto Sans';
  if(f!=='Noto Sans'){const l=document.createElement('link');l.rel='stylesheet';l.href='https://fonts.googleapis.com/css2?family='+f.replace(/ /g,'+')+':wght@400;500&display=swap';document.head.appendChild(l)}
  document.documentElement.style.setProperty('--body','"'+f+'","Noto Sans",system-ui,sans-serif')}
 $('hello').innerHTML=ruby(B.hello);
+{const L=$('look'),b=$('lookBtn');if(L&&b){const nm=L.dataset.name||'your look';let c=false;try{c=localStorage.getItem('lp-look-'+CONFIG.id)==='classic'}catch{}
+ const set=v=>{c=v;L.disabled=v;document.documentElement.classList.toggle('classic',v);b.textContent=v?'Switch back to '+nm:'Switch to the classic look';try{localStorage.setItem('lp-look-'+CONFIG.id,v?'classic':'own')}catch{}};b.hidden=false;b.onclick=()=>set(!c);set(c)}}
 
 /* ---------- mascot ---------- */
 const SP={
@@ -364,7 +369,7 @@ TABS.forEach(x=>$('t-'+x).onclick=()=>show(x));addEventListener('hashchange',()=
 
 /* ---------- CHAT ---------- */
 let convo=[],notes=[],busy=false,showTr=false,voiceOn=false;
-const lastU=()=>convo.filter(c=>c.role==='u').at(-1)?.text||'';const nrm=x=>String(x??'').replace(/[\s。、．，！？!?.,「」『』（）()…・〜~ー-]/g,'');
+const lastU=()=>convo.filter(c=>c.role==='u').at(-1)?.text||'';const nrm=x=>String(x??'').replace(/[\s。、．，！？!?.,「」『』（）()…・〜~ー¿¡،؟؛:;"'«»-]/g,'');
 (CONFIG.native.options||[CONFIG.native.name]).forEach(n=>$('fbLang').insertAdjacentHTML('beforeend',`<option>${esc(n)}</option>`));
 if((CONFIG.native.options||[]).length<2)$('fbLang').parentElement.hidden=true;
 const grammarUpTo=n=>BK.units.filter(u=>u.n<=n).map(u=>`${unitName} ${u.n}: ${u.g}`).join('\n');
@@ -560,7 +565,7 @@ $('rSay').onclick=()=>{if(story&&tts)tts.speak(plain([story.story.title,...story
 $('rNew').onclick=async()=>{if(reading)return;if(!await getSample()){$('rMsg').textContent='New stories work when this page is opened in Claude.';return}
  reading=true;$('rNew').disabled=true;$('rMsg').textContent=`${B.name} is writing a story…`;setMood('thinking');
  const tp=TOPICS.find(t=>t.id===$('rTopic').value)||TOPICS[Math.floor(Math.random()*TOPICS.length)];
- const known=shuffle((CONFIG.vocab||[]).filter(v=>!v.lesson||v.lesson<=S.lesson)).slice(0,120).map(v=>v.w).join('、');
+ const known=shuffle((CONFIG.vocab||[]).filter(v=>!v.lesson||v.lesson<=S.lesson)).slice(0,120).map(v=>v.w).join(T.furigana?'、':', ');
  const p=`Write a short reading text in ${T.name} for a learner using ${BK.name}, now at ${unitName} ${S.lesson}. Their language for meanings: ${S.fb}.
 TOPIC: ${tp.ask}.
 LEVEL (most important): about 3% above their level, mostly in vocabulary. About 97% of the words must be words they know; the other 3% (about one new word in every 30, so 3–5 in the whole story) are useful words just above their level, each made clear by the story. Use only grammar up to their ${unitName} (below) and short sentences. ${T.rules||''} 8–14 sentences.
